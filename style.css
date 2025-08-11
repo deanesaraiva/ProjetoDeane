@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo preto ocupando toda a tela */
+body {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Container com duas colunas */
+.container {
+    display: flex;
+    /*box-sizing: border-box;*/
+    padding-bottom: 20px;
+    background-color:#F5F5EF;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Lado direito */
+.container__R {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 0px 0px 50px;
+    color: #F5F5EF;
+}
+.container__R__top{
+    display: flex;
+    flex-direction: row;
+    gap:50px; 
+}
+.container__R__top__link{
+    font-family:"Lato", sans-serif;
+    font-size: 17px;
+    color:#441A11;
+    text-decoration: none;
+}
+.container__R__top__link:hover{
+    color:#E6CEB2;    
+}
+
+.container__R__center__texto{
+    text-align: left;
+    list-style-type: none;
+    padding: 5px;
+}
+.container__R__center__texto__titulo{
+    font-family: "Rubik", sans-serif;
+    font-weight:700;
+    font-size: 100px;
+    color:#441A11;
+}
+.container__R__center__texto__subtitulo{
+    font-family: "Lato", sans-serif; 
+    font-weight: 300;
+    font-style: normal;
+    font-size: 30px;
+    color:#441A11;
+}
+
+.container__R__rodape{
+    display: flex;
+    flex-direction: row;
+    padding: 17px 20px 0px 0px;
+    gap:50px; 
+}
+.container__R__rodape__link{
+    display: flex;
+    justify-content:space-between;
+    gap: 16px;
+    font-family:"Lato", sans-serif;
+    font-size: 17px;
+    color:#441A11;
+    text-decoration: none;
+    text-align: center;
+    padding: 5px;
+    border: 1px solid #E6CEB2;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+.container__R__rodape__link:hover{
+    color:#E6CEB2;
+    background: #614a30;
+}
+
+.email-btn {
+    padding: 17px 0px 0px 0px;
+    color: #E6CEB2;
+    font-size: 14px;
+    font-family:"Lato", sans-serif;
+    text-decoration: none;
+    border: 1px solid #E6CEB2;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+}
+.email-btn:hover {
+    background: #614a30;
+}
+
+
+/* Lado com imagem */
+.container__L {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: left;
+    
+}
+
+
+
+/*WORK*/
+.container__galeria {
+    display: flex;           /* lado a lado */
+    width: 53.5%;
+    height: 97vh;           /* altura total da janela */
+    gap: 10px;               /* espaço entre imagens */
+
+}
+
+.container__galeria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* preenche sem distorcer */
+    display: flex;
+}
+
+.container__galeria__grande {
+    flex: 1; /* ocupa mais espaço no lado esquerdo */
+}
+
+.container__galeria__lado {
+    flex: 1;                 /* ocupa menos espaço */
+    display: flex;
+    flex-direction: column;  /* empilha as 2 imagens */
+    gap: 10px;               /* espaço entre elas */
+}
+
+.lado img {
+  height: 50%; /* cada imagem metade da altura */
+}
+
+.container__w__center{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 0px 0px 50px;
+    color: #F5F5EF;
+
+}
+
+.container__w__center__texto__titulo{
+    font-family: "Rubik", sans-serif;
+    font-weight:400;
+    font-size: 30px;
+    color:#441A11;
+}
+.container__w__center__texto__subtitulo{
+    font-family: "Lato", sans-serif; 
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    color:#441A11;
+    width: 600px;
+}
+
+
+/*ABOUT ME*/
+.container__a {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: right;
+    padding: 12px 0px 0px 80px;
+}
+
+.container__a__center{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 0px 0px 0px;
+    color: #F5F5EF;
+}
+
+.container__a__center__texto__titulo{
+    font-family: "Rubik", sans-serif;
+    font-weight:400;
+    font-size: 30px;
+    color:#441A11;
+}
+.container__a__center__texto__subtitulo{
+    font-family: "Lato", sans-serif; 
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    color:#441A11;
+    width: 600px;
+}
+
+@media (max-width: 768px) {
+
+    /* Empilha tudo vertical */
+    .container {
+        flex-direction: column;
+        min-height: auto;
+        padding: 10px;
+    }
+
+    /* Imagens em topo (index e about) */
+    .container__L,
+    .container__a:nth-of-type(2),
+    .container__galeria {
+        order: -1;
+        padding: 0 0 20px 0;
+        width: 100%;
+    }
+
+    /* Ajusta a imagem */
+    .container__L img,
+    .container__a:nth-of-type(2) img,
+    .container__galeria img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Conteúdo abaixo */
+    .container__R,
+    .container__a:first-of-type,
+    .container__w__center {
+        padding: 0 10px 20px 10px;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    /* Nav topo */
+    .container__R__top {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 20px;
+        align-items: center;
+    }
+
+    .container__R__top__link {
+        font-size: 18px;
+    }
+
+    /* Textos index */
+    .container__R__center__texto__titulo {
+        font-size: clamp(28px, 6vw, 48px);
+        line-height: 1.1;
+    }
+    .container__R__center__texto__subtitulo {
+        font-size: clamp(16px, 4vw, 22px);
+    }
+
+    /* Textos about */
+    .container__a__center__texto__titulo {
+        font-size: clamp(24px, 6vw, 36px);
+    }
+    .container__a__center__texto__subtitulo {
+        max-width: 100%;
+        font-size: clamp(14px, 4vw, 18px);
+    }
+
+    /* Textos work */
+    .container__w__center__texto__titulo {
+        font-size: clamp(24px, 6vw, 36px);
+    }
+    .container__w__center__texto__subtitulo {
+        max-width: 100%;
+        font-size: clamp(14px, 4vw, 18px);
+    }
+
+    /* Rodapé */
+    .container__R__rodape {
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 10px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .container__R__rodape__link,
+    .email-btn {
+        width: 100%;
+        min-width: auto;
+        justify-content: center;
+    }
+
+    /* Galeria work para empilhar */
+    .container__galeria {
+        flex-direction: column;
+    }
+
+    .container__galeria__lado {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .container__galeria__lado img {
+        height: auto;
+        width: 100%;
+    }
+}
